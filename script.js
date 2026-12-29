@@ -1,5 +1,10 @@
+const PROTOCOL = "https" + "://";
+const HOST = "muj-dc-bot" + ".onrender.com";
+
 const STATUS_URL = "https://muj-dc-bot.onrender.com/api/status.json";
-const TEAM_URL = "https://muj-dc-bot.onrender.com/api/team.jsoun";
+const TEAM_URL = "https://muj-dc-bot.onrender.com/api/team.json";
+
+const DEFAULT_AVATAR = "";
 
 async function loadStatus() {
     try {
@@ -41,11 +46,11 @@ async function loadTeam() {
             const role = m[0] || "Člen AT";
             const name = m[1] || "Neznámý";
             const tag = m[2] || "";
-            const avatar = m[3] || "https://discordapp.com";
+            const avatar = m[3] || DEFAULT_AVATAR;
 
             return `
                 <div class="team-card">
-                    <img src="${avatar}" alt="${name}" class="team-avatar" onerror="this.src='https://discordapp.com'">
+                    <img src="${avatar}" alt="${name}" class="team-avatar" onerror="this.src='${DEFAULT_AVATAR}'">
                     <div class="team-name">${name}</div>
                     <div class="team-role">>> ${role}</div>
                     <div class="team-tag">${tag}</div>
@@ -56,6 +61,16 @@ async function loadTeam() {
         grid.innerHTML = "<p>Nepodařilo se načíst A-Team.</p>";
         console.error("Chyba při načítání A-Teamu:", err);
     }
+}
+
+function copyF8() {
+    const cmd = "connect 85.239.155.118:30120";
+    navigator.clipboard.writeText(cmd);
+    const badge = document.getElementById("f8-copied");
+    badge.style.display = "inline";
+    setTimeout(() => {
+        badge.style.display = "none";
+    }, 2000);
 }
 
 loadStatus();

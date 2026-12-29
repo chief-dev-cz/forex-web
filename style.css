@@ -119,13 +119,52 @@ body {
     background: #2563eb;
 }
 
-.btn.secondary {
-    background: #1e293b;
+.btn.discord {
+    background: #5865F2;
     color: #fff;
 }
 
-.btn.secondary:hover {
-    background: #334155;
+.btn.discord:hover {
+    background: #4752C4;
+}
+
+.f8-box {
+    margin: 22px auto 0;
+    background: #111827;
+    border: 1px solid #1e293b;
+    padding: 12px 22px;
+    border-radius: 10px;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    transition: 0.2s;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.f8-box:hover {
+    border-color: #3b82f6;
+    background: #162033;
+}
+
+.f8-label {
+    color: #94a3b8;
+    font-size: 14px;
+}
+
+.f8-box code {
+    color: #3b82f6;
+    font-family: monospace;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.f8-copied {
+    display: none;
+    color: #22c55e;
+    font-size: 13px;
+    font-weight: 600;
 }
 
 .section {
