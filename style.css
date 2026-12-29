@@ -428,3 +428,39 @@ footer {
     color: #64748b;
     margin-top: auto;
 }
+.bg-palms {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
+    overflow: hidden;
+}
+
+.palm {
+    position: absolute;
+    bottom: -15px;
+    width: 360px;
+    height: auto;
+    opacity: 0.75;
+    filter: drop-shadow(0 0 25px rgba(56, 189, 248, 0.18));
+}
+
+.palm-left {
+    left: -20px;
+}
+
+.palm-right {
+    right: -20px;
+}
+
+.navbar, .hero, .section, footer {
+    position: relative;
+    z-index: 1;
+}
+
+@media (max-width: 768px) {
+    .palm {
+        width: 200px;
+        opacity: 0.45;
+    }
+}
