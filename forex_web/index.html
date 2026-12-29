@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forex RP | FiveM Server</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">FOREX <span>RP</span></div>
+        <div class="nav-links">
+            <a href="#domu">Domů</a>
+            <a href="#pravidla">Pravidla</a>
+            <a href="#ateam">A-Team</a>
+        </div>
+    </nav>
+
+    <header id="domu" class="hero">
+        <h1>Vítej na <span>Forex RP</span></h1>
+        <p>Český a slovenský FiveM server zaměřený na kvalitní roleplay a aktivní komunitu.</p>
+        
+        <div class="status-box">
+            <div class="status-item">
+                <span class="label">Stav serveru</span>
+                <span id="server-status" class="value">Načítám...</span>
+            </div>
+            <div class="status-item">
+                <span class="label">Hráči ve hře</span>
+                <span id="server-players" class="value">- / -</span>
+            </div>
+            <div class="status-item">
+                <span class="label">Online na Discordu</span>
+                <span id="discord-online" class="value">-</span>
+            </div>
+        </div>
+
+        <div class="buttons">
+            <a href="fivem://connect/85.239.155.118:30120" class="btn primary">🚀 Připojit se do hry</a>
+            <a href="https://cfx.re" target="_blank" class="btn secondary">🔗 Cfx.re Odkaz</a>
+        </div>
+    </header>
+
+    <section id="pravidla" class="section">
+        <h2>Základní pravidla</h2>
+        <div class="rules-grid">
+            <div class="card">
+                <h3>1. Roleplay (RP)</h3>
+                <p>Vždy jednej tak, jako by tvá postava žila v reálném světě. Zákaz NonRP chování.</p>
+            </div>
+            <div class="card">
+                <h3>2. FearRP</h3>
+                <p>Važ si života své postavy. Pokud na tebe míří zbraň, poslouchej pokyny.</p>
+            </div>
+            <div class="card">
+                <h3>3. MetaGaming & PowerGaming</h3>
+                <p>Nepoužívej informace z Discordu/streamu ve hře a nedělej nereálné úkony.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="ateam" class="section">
+        <h2>A-Team</h2>
+        <div id="team-grid" class="team-grid">
+            <p class="loading-text">Načítám členy A-Teamu...</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Forex RP • Všechna práva vyhrazena</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
