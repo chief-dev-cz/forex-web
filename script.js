@@ -6,6 +6,37 @@ const TEAM_URL = "https://muj-dc-bot.onrender.com/api/team.json";
 
 const DEFAULT_AVATAR = "";
 
+function showPage(pageId, linkEl) {
+    document.querySelectorAll('.page-section').forEach(sec => {
+        sec.classList.remove('active');
+    });
+    document.querySelectorAll('.nav-item').forEach(item => {
+        item.classList.remove('active');
+    });
+
+    const target = document.getElementById(pageId);
+    if (target) {
+        target.classList.add('active');
+    }
+    if (linkEl) {
+        linkEl.classList.add('active');
+    }
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function filterRules(category, btn) {
+    document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+
+    document.querySelectorAll('.rule-block').forEach(block => {
+        if (category === 'all' || block.dataset.cat === category) {
+            block.style.display = 'block';
+        } else {
+            block.style.display = 'none';
+        }
+    });
+}
+
 async function loadStatus() {
     try {
         const res = await fetch(STATUS_URL);
@@ -43,7 +74,7 @@ async function loadTeam() {
         }
 
         grid.innerHTML = members.map(m => {
-            const role = m[0] || "Člen AT";
+            const role = (m[0] || "Člen AT").replace(/^>>\s*/, "");
             const name = m[1] || "Neznámý";
             const tag = m[2] || "";
             const avatar = m[3] || DEFAULT_AVATAR;

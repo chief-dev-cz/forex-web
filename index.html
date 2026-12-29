@@ -10,13 +10,13 @@
     <nav class="navbar">
         <div class="logo">FOREX <span>RP</span></div>
         <div class="nav-links">
-            <a href="#domu">Domů</a>
-            <a href="#pravidla">Pravidla</a>
-            <a href="#ateam">A-Team</a>
+            <a href="#" class="nav-item active" onclick="showPage('domu', this); return false;">Domů</a>
+            <a href="#" class="nav-item" onclick="showPage('pravidla', this); return false;">Pravidla</a>
+            <a href="#" class="nav-item" onclick="showPage('ateam', this); return false;">A-Team</a>
         </div>
     </nav>
 
-    <header id="domu" class="hero">
+    <header id="domu" class="hero page-section active">
         <h1>Vítej na <span>Forex RP</span></h1>
         <p>Český a slovenský FiveM server zaměřený na kvalitní roleplay a aktivní komunitu.</p>
         
@@ -47,7 +47,7 @@
         </div>
     </header>
 
-    <section id="pravidla" class="section">
+    <section id="pravidla" class="section page-section">
         <h2>Pravidla serveru</h2>
 
         <div class="rules-filter">
@@ -85,35 +85,6 @@
                 <div class="card rule-yellow"><h3>⚠️ Změna pravidel</h3><p>Vedení může pravidla kdykoliv změnit či doplnit bez předchozího upozornění. Hráč je povinen pravidla sledovat.</p></div>
                 <div class="card rule-yellow"><h3>⚠️ Konečné slovo</h3><p>V případě sporů a nejasností má vedení serveru vždy rozhodující a konečné slovo. Nelze se odvolat.</p></div>
                 <div class="card rule-yellow"><h3>⚠️ Omezení přístupu</h3><p>Vedení serveru si vyhrazuje právo kdykoliv omezit nebo zcela zamezit přístup jednotlivým hráčům bez nutnosti sdělovat důvod.</p></div>
-            </div>
-        </div>
-        <div class="rule-block" data-cat="terminologie">
-            <h3 class="rules-category purple">Základní RP terminologie a příkazy</h3>
-            <div class="rules-grid">
-                <div class="card rule-purple"><h3>RP | Roleplay</h3><p>Hraní vymyšlené postavy a jejího příběhu v uměle vytvořeném (herním) světě. Ve městě Los Santos. Hráč se musí chovat jako by šlo o skutečný život.</p></div>
-                <div class="card rule-purple"><h3>IC | In Character</h3><p>Vše, co se děje a říká přímo v rámci herního příběhu vaší postavy.</p></div>
-                <div class="card rule-purple"><h3>OOC | Out Of Character</h3><p>Vše, co se děje mimo herní postavu (reálný svět, řešení technických problémů).</p></div>
-                <div class="card rule-purple"><h3>/me</h3><p>Slouží k popsání určité činnosti, která nahrazuje animaci a nelze provést přímo ve hře.</p><div class="rule-example">Příklad: /me zavazuje si tkaničky</div></div>
-                <div class="card rule-purple"><h3>/do</h3><p>Popisuje vykonanou aktivitu, přičemž je očekávána reakce jiného hráče. V /do nesdílíme své myšlenky a pocity. V tomto commandu je zakázáno lhát!</p><div class="rule-example">/me dává dýchnout testerem (Osoba 1)<br>/do Kolik nadýchal? (Osoba 1)<br>/do 0 promile (Osoba 2)</div></div>
-                <div class="card rule-purple"><h3>/try</h3><p>Slouží k náhodnému vygenerování ANO či NE a používá se jako doplněk k příkazu /do. Zákaz využívání /try v rámci pravidla Passive RP!</p><div class="rule-example">/me Hází míč na koš<br>/do Trefil se?<br>/try</div></div>
-                <div class="card rule-purple"><h3>/stav</h3><p>Příkaz pro zobrazení aktuálního fyzického stavu postavy nad hlavou. Nelze přes něj RPit myšlenky.</p><div class="rule-example">Příklad: /stav má obvázanou ruku</div></div>
-            </div>
-        </div>
-
-        <div class="rule-block" data-cat="prohresky">
-            <h3 class="rules-category red">Porušení RP pravidel a prohřešky</h3>
-            <div class="rules-grid">
-                <div class="card rule-red"><h3>KOS | Kill On Sight</h3><p>Napadení nebo zabití jiného hráče na první pohled, bez jakékoliv předchozí RP interakce.</p></div>
-                <div class="card rule-red"><h3>NVL | Not Valuing Your Life</h3><p>Je důležité si uvědomit, že život Vaší postavy i postav ostatních je cenný, a podle toho byste k němu měli přistupovat.</p></div>
-                <div class="card rule-red"><h3>Mixing</h3><p>Míchání OOC informací do IC hry, která odkazuje na mimo-herní záležitosti.</p><div class="rule-example">Příklady: „Admin to vyřeší“, „Počkej, došla mamka“, „Počkej, kamarádovi spadla hra“, „Nachvíli budu AFK“, „Zachvíli bude restart“</div></div>
-                <div class="card rule-red"><h3>MetaGaming</h3><p>Metagaming zahrnuje používání informací získaných OOC (např. z Discordu, streamu apod.). Za metagaming se rovněž považuje účast ve voice chatu v průběhu RP (například na Discordu či Teamspeaku).</p></div>
-                <div class="card rule-red"><h3>FailRP</h3><p>Všeobecné porušení pravidel.</p></div>
-                <div class="card rule-red"><h3>PowerGaming</h3><p>Provádění nereálných úkonů, které by člověk v reálném světě nedokázal udělat.</p></div>
-                <div class="card rule-red"><h3>NonRP Driving</h3><p>Nereálná jízda s vozidlem (např. skoky z útesů, jízda se supersportem v těžkém terénu).</p></div>
-                <div class="card rule-red"><h3>Peace time</h3><p>Období vyhlášené administrátorem, během kterého je přísně zakázána jakákoliv nelegální aktivita.</p></div>
-                <div class="card rule-red"><h3>FearRP</h3><p>Vaše postava musí projevovat přirozený strach v nebezpečných situacích:</p><div class="rule-example">• GunFear – strach z jakékoli zbraně<br>• CopFear – strach a respekt z policie a státních složek<br>• DogFear – strach z útočných a policejních psů (K-9) apod.<br>• JobFear – strach ze ztráty zaměstnání a obživy</div></div>
-                <div class="card rule-red"><h3>NonRP Injuries</h3><p>Povinnost adekvátně simulovat a RPit zranění podle jejich reálné závažnosti.</p></div>
-                <div class="card rule-red"><h3>PassiveRP</h3><p>Povinnost brát v potaz, že na veřejných místech a v okolí státních budov se pohybují fiktivní lidé (NPC/civilisté/personál), i když je fyzicky nevidíte. Nepřítomnost hráčů nelze využívat ve svůj prospěch.</p></div>
             </div>
         </div>
         <div class="rule-block" data-cat="pokrocila">
@@ -195,7 +166,7 @@
         </div>
     </section>
 
-    <section id="ateam" class="section">
+    <section id="ateam" class="section page-section">
         <h2>A-Team</h2>
         <div id="team-grid" class="team-grid">
             <p class="loading-text">Načítám členy A-Teamu...</p>
