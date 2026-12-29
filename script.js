@@ -1,5 +1,5 @@
-const STATUS_URL = "https://onrender.com";
-const TEAM_URL = "https://onrender.com";
+const STATUS_URL = "https://muj-dc-bot.onrender.com/api/status.json";
+const TEAM_URL = "https://muj-dc-bot.onrender.com/api/team.jsoun";
 
 async function loadStatus() {
     try {
