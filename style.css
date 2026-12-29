@@ -9,6 +9,9 @@ body {
     background-color: #0b0f19;
     color: #ffffff;
     line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
 }
 
 .navbar {
@@ -53,6 +56,15 @@ body {
 .page-section.active {
     display: block;
     animation: fadeIn 0.25s ease-in-out;
+}
+
+.hero.active {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
 }
 
 @keyframes fadeIn {
@@ -183,9 +195,11 @@ body {
 }
 
 .section {
-    padding: 70px 8%;
+    padding: 60px 8%;
     max-width: 1200px;
+    width: 100%;
     margin: 0 auto;
+    flex: 1;
 }
 
 .section h2 {
@@ -347,8 +361,8 @@ body {
 
 footer {
     text-align: center;
-    padding: 30px;
+    padding: 20px;
     border-top: 1px solid #1e293b;
     color: #64748b;
-    margin-top: 50px;
+    margin-top: auto;
 }
