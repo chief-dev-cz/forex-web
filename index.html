@@ -5,10 +5,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Forex RP | FiveM Server</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="logo.png">
 </head>
 <body>
     <nav class="navbar">
-        <div class="logo">FOREX <span>RP</span></div>
+        <a href="#" class="logo" onclick="showPage('domu', document.querySelector('.nav-item')); return false;">
+            <img src="logo.png" alt="Forex RP Logo" class="nav-logo">
+            <span>FOREX <span class="ice-text">RP</span></span>
+        </a>
         <div class="nav-links">
             <a href="#" class="nav-item active" onclick="showPage('domu', this); return false;">Domů</a>
             <a href="#" class="nav-item" onclick="showPage('pravidla', this); return false;">Pravidla</a>
@@ -17,6 +21,11 @@
     </nav>
 
     <header id="domu" class="hero page-section active">
+        <div class="hero-banner-wrap">
+            <img src="banner.png" alt="Forex RP Banner" class="hero-banner">
+        </div>
+        <img src="logo.png" alt="Forex RP" class="hero-logo">
+
         <h1>Vítej na <span>Forex RP</span></h1>
         <p>Český a slovenský FiveM server zaměřený na kvalitní roleplay a aktivní komunitu.</p>
         
